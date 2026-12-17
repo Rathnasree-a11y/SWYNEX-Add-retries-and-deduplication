@@ -1,4 +1,4 @@
-test_id,test_case,expected_result,observed_result
-T01,Normal input,24 records,24 records
+test_id,test_case,expected,observed
+T01,Normal input,24 records processed,24 records processed
 T02,Empty input,0 records,0 records
 T03,Invalid attempt,Invalid attempt,Invalid attempt
