@@ -1,0 +1,4 @@
+event_id,lead_id,segment,status,attempt,result
+EVENT-0001,LEAD-0001,Small business,closed,1,Processed
+EVENT-0002,LEAD-0002,Enterprise,pending,2,Retry scheduled
+EVENT-0003,LEAD-0003,Enterprise,open,1,Processed
